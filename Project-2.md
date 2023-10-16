@@ -1,3 +1,11 @@
+**Plan of attack**   
+1. Confirm connectivity and redundancy on VRRP/OPT
+2. Web02 setup - do this before setting up haproxy to make life easier when testing
+3. SEt up haproxy 1 and 2 - get haproxy set up before keepalive   
+4. Set up Keepalive   
+5. Update NAT rules   
+***
+
 VYOS 1   
 * set high-availability vrrp group langroup0 address 10.0.5.1/24
 * set high-availability vrrp group langroup0 interface 'eth1'
